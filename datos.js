@@ -97,10 +97,19 @@ window.CURSO = {
         { titulo: "Video: semáforo en una tabla", url: "https://drive.google.com/file/d/1ZByPNkfDXMpoH76703RgGEcfIrv3-WBv/view", tipo: "video" },
         { titulo: "Dataset de formularios MEL (SADAP) y bases del curso", url: carpeta("1J1zqH6fC52tHJtacYFlf2_MF6pa7bK57"), tipo: "base" }
       ] },
-    { n: 7, fecha: "2026-12-03", titulo: "Conexión a los datos y publicación",
-      resumen: "Conectamos a otras fuentes, publicamos en Power BI en la web y dejamos la actualización programada.",
-      aprendemos: ["Conectar a SharePoint, Google Sheets, una API o SQL", "Publicar y compartir en Power BI en la web", "Actualización programada, puerta de enlace y licencias (Pro y no Pro)", "Opcional: seguridad por fila y vista para celular"],
-      presentacion: "", grabacion: "", guia: "", tarea: null, complementario: [] },
+    { n: 7, fecha: "2026-12-03", titulo: "Cerrar los indicadores y publicar el tablero",
+      resumen: "Terminamos la página Estratégico con los indicadores de porcentaje y el 9A, y publicamos el tablero para que se actualice solo y llegue a quien decide.",
+      aprendemos: ["Terminar la página Estratégico: semáforo, etapas, consejos y 9A", "Indicadores de porcentaje: se dividen numeradores y denominadores", "Publicar en el servicio Power BI, con la fecha de actualización a la vista", "Actualización programada, puerta de enlace y licencias", "Compartir con quien decide: compartir no es publicar en la web"],
+      presentacion: "", grabacion: "", guia: "", tarea: null,
+      complementario: [
+        { titulo: "Comience con el servicio Microsoft Power BI", url: "https://adoption.microsoft.com/es-es/user-training/get-started-with-microsoft-power-bi-service/", tipo: "lectura" },
+        { titulo: "Publicar modelos semánticos e informes desde Power BI Desktop (Microsoft Learn)", url: "https://learn.microsoft.com/es-es/power-bi/create-reports/desktop-upload-desktop-files", tipo: "lectura" },
+        { titulo: "Ver informes y paneles compartidos en Power BI (Microsoft Learn)", url: "https://learn.microsoft.com/es-es/power-bi/explore-reports/end-user-shared-with-me", tipo: "lectura" },
+        { titulo: "Introducción a la creación en el servicio Power BI: licencia gratuita, Pro o PPU (Microsoft Learn)", url: "https://learn.microsoft.com/es-es/power-bi/fundamentals/service-get-started", tipo: "lectura" },
+        { titulo: "Precios de Power BI (México)", url: "https://www.microsoft.com/es-mx/power-platform/products/power-bi/pricing", tipo: "lectura" },
+        { titulo: "Actualizar un archivo de Power BI Desktop guardado en OneDrive o SharePoint (Microsoft Learn)", url: "https://learn.microsoft.com/es-es/power-bi/connect-data/refresh-desktop-file-onedrive", tipo: "lectura" },
+        { titulo: "Puerta de enlace de datos local", url: "https://www.microsoft.com/es-es/power-platform/products/power-bi/gateway", tipo: "lectura" }
+      ] },
     { n: 8, fecha: "2026-12-10", titulo: "Caso FECHAC: presentamos los tableros",
       resumen: "Cada persona presenta su tablero y cerramos con buenas prácticas y uso responsable de la IA.",
       aprendemos: ["Cada persona presenta su tablero", "Devolución y buenas prácticas", "Uso responsable de la IA con datos institucionales"],
