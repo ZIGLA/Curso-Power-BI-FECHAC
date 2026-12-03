@@ -18,7 +18,7 @@ window.CURSO = {
   horario: "Jueves de 9:00 a 11:00 · hora del centro de México · Google Meet",
   meet: "",                  // enlace fijo de Google Meet del curso (opcional)
   mostrarRecursos: true,     // false para ocultar la sección Recursos
-  portada: 6,              // clase a la que lleva el botón de la portada (null = la última con grabación)
+  portada: 7,             // clase a la que lleva el botón de la portada (null = la última con grabación)
 
   carpetas: {
     guias: carpeta("1lZKPSeqY1PLd_Vgzjn-t5UjXjWrhWOY6"),
@@ -98,10 +98,13 @@ window.CURSO = {
         { titulo: "Dataset de formularios MEL (SADAP) y bases del curso", url: carpeta("1J1zqH6fC52tHJtacYFlf2_MF6pa7bK57"), tipo: "base" }
       ] },
     { n: 7, fecha: "2026-12-03", titulo: "Cerrar los indicadores y publicar el tablero",
-      resumen: "Terminamos la página Estratégico con los indicadores de porcentaje y el 9A, y publicamos el tablero para que se actualice solo y llegue a quien decide.",
-      aprendemos: ["Terminar la página Estratégico: semáforo, etapas, consejos y 9A", "Indicadores de porcentaje: se dividen numeradores y denominadores", "Publicar en el servicio Power BI, con la fecha de actualización a la vista", "Actualización programada, puerta de enlace y licencias", "Compartir con quien decide: compartir no es publicar en la web"],
-      presentacion: "", grabacion: "", guia: "", tarea: null,
+      resumen: "Terminamos la página Estratégico con los indicadores de porcentaje y publicamos el tablero para que se actualice solo y llegue a quien decide.",
+      aprendemos: ["Terminar la página Estratégico: semáforo, etapas y consejos", "Indicadores de porcentaje: se dividen numeradores y denominadores", "Publicar en el servicio Power BI, con la fecha de actualización a la vista", "Actualización programada, puerta de enlace y licencias", "Compartir con quien decide: compartir no es publicar en la web"],
+      presentacion: "https://docs.google.com/presentation/d/1EbMsFpwup0SENKBXF7rJ8V-PyqPPMYgtTx-cHeuIevU/edit", grabacion: "1pTaa-ZiJjPUkmgAqjkQDQ4Q4oYJlcXBt",
+      guia: doc("17bglwnfkO1iOjOaPkLj2KqMPdxIeHemJramK9bGdyyQ"),
+      tarea: { url: doc("11Ewdh4Ts2UoCayTNJr6fUmMELRJ9UOnr3DGSoVNQx5o"), entrega: "Antes de la sesión 8 (jueves 10 de diciembre)", resumen: "Dejar el tablero listo para presentar: pulir las páginas, completar Indicadores de porcentaje, sumar 6A y 7A y, con licencia Pro, publicarlo." },
       complementario: [
+        { titulo: "Recursos: tablero de la sesión 6 resuelto, logo y tema de FECHAC", url: carpeta("1ZMG8A9dZfwvDiq6AnfVzC9enTHpBUrss"), tipo: "plantilla" },
         { titulo: "Comience con el servicio Microsoft Power BI", url: "https://adoption.microsoft.com/es-es/user-training/get-started-with-microsoft-power-bi-service/", tipo: "lectura" },
         { titulo: "Publicar modelos semánticos e informes desde Power BI Desktop (Microsoft Learn)", url: "https://learn.microsoft.com/es-es/power-bi/create-reports/desktop-upload-desktop-files", tipo: "lectura" },
         { titulo: "Ver informes y paneles compartidos en Power BI (Microsoft Learn)", url: "https://learn.microsoft.com/es-es/power-bi/explore-reports/end-user-shared-with-me", tipo: "lectura" },
