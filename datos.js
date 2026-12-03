@@ -109,7 +109,6 @@ window.CURSO = {
         { titulo: "Publicar modelos semánticos e informes desde Power BI Desktop (Microsoft Learn)", url: "https://learn.microsoft.com/es-es/power-bi/create-reports/desktop-upload-desktop-files", tipo: "lectura" },
         { titulo: "Ver informes y paneles compartidos en Power BI (Microsoft Learn)", url: "https://learn.microsoft.com/es-es/power-bi/explore-reports/end-user-shared-with-me", tipo: "lectura" },
         { titulo: "Introducción a la creación en el servicio Power BI: licencia gratuita, Pro o PPU (Microsoft Learn)", url: "https://learn.microsoft.com/es-es/power-bi/fundamentals/service-get-started", tipo: "lectura" },
-        { titulo: "Precios de Power BI (México)", url: "https://www.microsoft.com/es-mx/power-platform/products/power-bi/pricing", tipo: "lectura" },
         { titulo: "Actualizar un archivo de Power BI Desktop guardado en OneDrive o SharePoint (Microsoft Learn)", url: "https://learn.microsoft.com/es-es/power-bi/connect-data/refresh-desktop-file-onedrive", tipo: "lectura" },
         { titulo: "Puerta de enlace de datos local", url: "https://www.microsoft.com/es-es/power-platform/products/power-bi/gateway", tipo: "lectura" }
       ] },
