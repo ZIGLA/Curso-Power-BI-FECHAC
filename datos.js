@@ -109,7 +109,7 @@ window.CURSO = {
         { titulo: "Publicar modelos semánticos e informes desde Power BI Desktop (Microsoft Learn)", url: "https://learn.microsoft.com/es-es/power-bi/create-reports/desktop-upload-desktop-files", tipo: "lectura" },
         { titulo: "Ver informes y paneles compartidos en Power BI (Microsoft Learn)", url: "https://learn.microsoft.com/es-es/power-bi/explore-reports/end-user-shared-with-me", tipo: "lectura" },
         { titulo: "Introducción a la creación en el servicio Power BI: licencia gratuita, Pro o PPU (Microsoft Learn)", url: "https://learn.microsoft.com/es-es/power-bi/fundamentals/service-get-started", tipo: "lectura" },
-        { titulo: "Actualizar un archivo de Power BI Desktop guardado en OneDrive o SharePoint (Microsoft Learn)", url: "https://learn.microsoft.com/es-es/power-bi/connect-data/refresh-desktop-file-onedrive", tipo: "lectura" },
+        { titulo: "Configurar la actualización programada (Microsoft Learn)", url: "https://learn.microsoft.com/es-es/power-bi/connect-data/refresh-scheduled-refresh", tipo: "lectura" },
         { titulo: "Puerta de enlace de datos local", url: "https://www.microsoft.com/es-es/power-platform/products/power-bi/gateway", tipo: "lectura" }
       ] },
     { n: 8, fecha: "2026-12-10", titulo: "Caso FECHAC: presentamos los tableros",
