@@ -18,7 +18,7 @@ window.CURSO = {
   horario: "Jueves de 9:00 a 11:00 · hora del centro de México · Google Meet",
   meet: "",                  // enlace fijo de Google Meet del curso (opcional)
   mostrarRecursos: true,     // false para ocultar la sección Recursos
-  portada: 7,             // clase a la que lleva el botón de la portada (null = la última con grabación)
+  portada: 8,            // clase a la que lleva el botón de la portada (null = la última con grabación)
 
   carpetas: {
     guias: carpeta("1lZKPSeqY1PLd_Vgzjn-t5UjXjWrhWOY6"),
@@ -112,10 +112,18 @@ window.CURSO = {
         { titulo: "Configurar la actualización programada (Microsoft Learn)", url: "https://learn.microsoft.com/es-es/power-bi/connect-data/refresh-scheduled-refresh", tipo: "lectura" },
         { titulo: "Puerta de enlace de datos local", url: "https://www.microsoft.com/es-es/power-platform/products/power-bi/gateway", tipo: "lectura" }
       ] },
-    { n: 8, fecha: "2026-12-10", titulo: "Caso FECHAC: presentamos los tableros",
-      resumen: "Cada persona presenta su tablero y cerramos con buenas prácticas y uso responsable de la IA.",
-      aprendemos: ["Cada persona presenta su tablero", "Devolución y buenas prácticas", "Uso responsable de la IA con datos institucionales"],
-      presentacion: "", grabacion: "", guia: "", tarea: null, complementario: [] }
+    { n: 8, fecha: "2026-12-10", titulo: "Tableros al día y cierre del curso",
+      resumen: "Conectamos el tablero a un Excel en línea para que se actualice solo, vimos tableros de otros proyectos y cerramos el curso con Power BI e IA.",
+      aprendemos: ["Conectar un Excel en línea por Web o por una carpeta de SharePoint", "Programar la actualización, con o sin puerta de enlace", "Tableros reales de otros proyectos: individual, por áreas, estratégico y de monitoreo", "Power BI con IA: medidas, revisión y documentación del tablero, con cuidado", "Cómo seguir: una persona responsable por tablero y un área de trabajo del equipo"],
+      presentacion: "https://docs.google.com/presentation/d/1vM1xzIqpjqaNGO3RkhAHlRc0Z6uWn4Cz3q6Yndu5xuM/edit", grabacion: "1c5sZZe8ixWXKUQb1Vt_Xf5KzlnUBqH12", guia: "", tarea: null,
+      complementario: [
+        { titulo: "Recursos: archivo de la sesión 8 y ejemplo de conexión a SharePoint", url: carpeta("1ZMG8A9dZfwvDiq6AnfVzC9enTHpBUrss"), tipo: "plantilla" },
+        { titulo: "Conectar y actualizar un Excel de OneDrive o SharePoint (Microsoft Learn)", url: "https://learn.microsoft.com/es-es/power-bi/connect-data/refresh-excel-file-onedrive", tipo: "lectura" },
+        { titulo: "Configurar la actualización programada (Microsoft Learn)", url: "https://learn.microsoft.com/es-es/power-bi/connect-data/refresh-scheduled-refresh", tipo: "lectura" },
+        { titulo: "Qué es una puerta de enlace y cuándo se necesita (Microsoft Learn)", url: "https://learn.microsoft.com/es-es/power-bi/connect-data/service-gateway-onprem", tipo: "lectura" },
+        { titulo: "Publicar en la web: cuándo sí y cuándo no (Microsoft Learn)", url: "https://learn.microsoft.com/es-es/power-bi/collaborate-share/service-publish-to-web", tipo: "lectura" },
+        { titulo: "Compartir informes y paneles (Microsoft Learn)", url: "https://learn.microsoft.com/es-es/power-bi/collaborate-share/service-share-dashboards", tipo: "lectura" }
+      ] }
   ],
 
   recursos: [
